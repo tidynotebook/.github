@@ -1,6 +1,6 @@
-# tidy notebook
+# Tidy Notebook
 
-tidy notebook is a self-hosted Markdown notes application. A note is a plain
+Tidy Notebook is a self-hosted Markdown notes application. A note is a plain
 Markdown file in a folder that you choose. Typing writes a draft on your
 device. Save creates one version on your server.
 
